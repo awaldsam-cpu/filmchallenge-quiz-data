@@ -3,9 +3,10 @@
   "quizzes": [
     {
       "tmdbID": 5255,
-      "version": 1,
-      "file": "ReviewedQuiz-5255-v1.json",
-      "sha256": "cdc751aff82c3887aa67b1cffe6fa52e05eaf6ed2cf09858cdd352594dd2d53b"
+      "sha256": "7d68c0ac7f4937457a9a478c909650c75901dd0f8d08fa8b559096ee92cb0a1d",
+      "packageSchemaVersion": 2,
+      "version": 2,
+      "file": "ReviewedQuiz-5255-v2.json"
     }
   ]
 }
